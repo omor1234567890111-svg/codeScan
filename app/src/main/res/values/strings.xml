@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">File Scanner</string>
+    <string name="app_subtitle">Intelligent Code &amp; File Analyzer</string>
+    <string name="tab_paste">Paste Code</string>
+    <string name="tab_file">Select File</string>
+    <string name="hint_code">Paste your code here…\n\nSupports: Kotlin, Java, Python, JS, C++, HTML, CSS, JSON, XML, SQL and more.</string>
+    <string name="btn_select_file">Choose File from Device</string>
+    <string name="btn_scan">Scan &amp; Analyze</string>
+    <string name="btn_clear">Clear</string>
+    <string name="result_title">Analysis Result</string>
+    <string name="no_content">No content to scan. Paste code or select a file first.</string>
+    <string name="scanning">Scanning… Please wait</string>
+    <string name="file_selected">Selected: %1$s</string>
+    <string name="language_detected">Language Detected</string>
+    <string name="file_type">File Type / Purpose</string>
+    <string name="structure">Code Structure</string>
+    <string name="summary">Summary &amp; Explanation</string>
+    <string name="details">Detailed Breakdown</string>
+    <string name="lines">Lines</string>
+    <string name="chars">Characters</string>
+    <string name="functions">Functions / Methods</string>
+    <string name="classes">Classes / Objects</string>
+    <string name="imports">Imports / Dependencies</string>
+    <string name="premium_badge">PREMIUM AI SCAN</string>
+</resources>
